@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ 나, 누리: AI 유치원 선생님 도우미</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Jua&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <header class="glass-header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>🌱 나, 누리</h1>
+                <span class="badge">Teacher's Partner</span>
+            </div>
+            <p class="subtitle">유치원 선생님을 위한 누리과정 교수학습 도우미</p>
+        </div>
+
+    </header>
+
+    <main>
+        <!-- Navigation -->
+        <nav class="glass-nav">
+            <button class="nav-btn active" data-target="feature1">
+                <span class="icon">📅</span> 계획안
+            </button>
+            <button class="nav-btn" data-target="feature2">
+                <span class="icon">🎵</span> 동요 나라
+            </button>
+            <button class="nav-btn" data-target="feature3">
+                <span class="icon">📖</span> 그림책 수업
+            </button>
+            <button class="nav-btn" data-target="feature_read">
+                <span class="icon">📑</span> 독서활동지
+            </button>
+            <button class="nav-btn" data-target="feature4">
+                <span class="icon">🗝️</span> 이야기 대탈출
+            </button>
+            <button class="nav-btn" data-target="feature5">
+                <span class="icon">📝</span> 관찰 기록
+            </button>
+            <button class="nav-btn" data-target="feature6">
+                <span class="icon">📘</span> 누리과정 정보
+            </button>
+        </nav>
+
+        <!-- Feature 1: Activity Plan -->
+        <section id="feature1" class="feature-section active">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>📝 누리과정 활동 계획</h2>
+                    <p>경기도 교육청 '놀이온' 사이트에서 활동 계획을 참고하세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn primary-glow"
+                        onclick="window.open('https://more.goe.go.kr/kids-love/index.do', '_blank')">
+                        🚀 놀이온(Kids Love) 바로가기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 2: Nursery Rhyme Land -->
+        <section id="feature2" class="feature-section">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>🎵 동요 나라</h2>
+                    <p>신나는 동요를 들으며 아이들과 즐거운 시간을 보내보세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn"
+                        onclick="window.open('https://youtu.be/_SV7GUCONdo?si=3s1HH1blzzOtzfXG', '_blank')">
+                        📺 인기 동요 모음 듣기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 3: Picture Book Lesson -->
+        <section id="feature3" class="feature-section">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>📚 그림책 수업</h2>
+                    <p>작가가 읽어주는 그림책 영상으로 수업을 풍성하게 만들어보세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn"
+                        onclick="window.open('http://iyagikot.com/watching/%ec%9e%91%ea%b0%80%ea%b0%80-%ec%9d%bd%ec%96%b4-%ec%a3%bc%eb%8a%94-%ea%b7%b8%eb%a6%bc%ec%b1%85/', '_blank')">
+                        📺 작가가 읽어주는 그림책 바로가기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature New: Reading Worksheet -->
+        <section id="feature_read" class="feature-section">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>📑 독서 활동지</h2>
+                    <p>그림책 수업과 연계된 다양한 독서 활동지를 확인해보세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn" onclick="window.open('https://zoo2026.github.io/dl13/', '_blank')">
+                        📥 독서활동지 다운로드 바로가기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 4: Story Escape -->
+        <section id="feature4" class="feature-section">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>🗝️ 이야기 대탈출</h2>
+                    <p>아이들이 좋아하는 방탈출 게임으로 즐거운 독서 활동을 시작해보세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn" onclick="window.open('https://zoo2026.github.io/dl12/', '_blank')">
+                        🚪 이야기 대탈출 바로가기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 5: Observation -->
+        <section id="feature5" class="feature-section">
+            <div class="glass-card full-width">
+                <div class="card-header">
+                    <h2>✏️ 유아 관찰 기록</h2>
+                    <p>유아의 관찰 내용을 자유롭게 기록해 보세요.</p>
+                </div>
+                <div class="card-body">
+                    <div class="input-grid">
+                        <div class="form-group full">
+                            <label>관찰 상황 메모</label>
+                            <textarea id="f5-memo" rows="5"
+                                placeholder="예: 지수가 블록놀이 하다가 친구랑 싸웠는데 금방 화해하고 같이 맘."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>관련 영역</label>
+                            <select id="f5-domain" class="custom-select">
+                                <option value="사회관계">사회관계</option>
+                                <option value="의사소통">의사소통</option>
+                                <option value="신체운동·건강">신체운동·건강</option>
+                                <option value="예술경험">예술경험</option>
+                                <option value="자연탐구">자연탐구</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>상황 유형</label>
+                            <select id="f5-type" class="custom-select">
+                                <option value="놀이">놀이 상황</option>
+                                <option value="상호작용">또래 상호작용</option>
+                                <option value="문제해결">갈등 및 문제해결</option>
+                            </select>
+                        </div>
+                    </div>
+                    <!-- Button Removed as per request, replaced with simple Save -->
+                    <button class="action-btn" id="saveObsBtn">💾 기록 저장하기 (내 기기)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature 6: Nuri Curriculum Info -->
+        <section id="feature6" class="feature-section">
+            <div class="glass-card full-width link-card">
+                <div class="card-header">
+                    <h2>📘 누리과정 교육과정 정보</h2>
+                    <p>교육부의 누리과정 정보 포털 'i-누리'에서 공식 자료를 확인하세요.</p>
+                </div>
+                <div class="card-body center-content">
+                    <button class="action-btn" onclick="window.open('https://i-nuri.go.kr', '_blank')">
+                        🏛️ i-누리 포털 바로가기
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright © 2025 임민희, 박수란, 류현정, 박민주. All rights reserved.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
